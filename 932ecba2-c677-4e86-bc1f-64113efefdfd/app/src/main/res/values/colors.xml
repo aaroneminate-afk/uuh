@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="primary">#0D6EFD</color>
+    <color name="primary_dark">#0A58CA</color>
+    <color name="primary_light">#E7F1FF</color>
+
+    <!-- Accent for steering -->
+    <color name="steering_bg">#1B2A4A</color>
+    <color name="steering_fg">#FFFFFF</color>
+    <color name="steering_accent">#0D6EFD</color>
+
+    <!-- Button grid -->
+    <color name="btn_bg">#1F2937</color>
+    <color name="btn_bg_pressed">#374151</color>
+    <color name="btn_text">#FFFFFF</color>
+    <color name="btn_text_secondary">#9CA3AF</color>
+
+    <!-- Groups -->
+    <color name="group_driving">#0F766E</color>
+    <color name="group_lights">#DC2626</color>
+    <color name="group_horns">#B45309</color>
+    <color name="group_camera">#6D28D9</color>
+    <color name="group_misc">#4B5563</color>
+
+    <!-- Status bar -->
+    <color name="status_bg">#0B1220</color>
+    <color name="status_text">#F3F4F6</color>
+
+    <!-- Generic -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

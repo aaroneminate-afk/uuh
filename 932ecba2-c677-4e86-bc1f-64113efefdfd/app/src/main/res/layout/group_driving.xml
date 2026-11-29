@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/group_driving"
+    android:paddingVertical="@dimen/spacer_tiny"
+    android:paddingHorizontal="@dimen/spacer_small">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DRIVING"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.15"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <!-- Throttle -->
+        <Button
+            android:id="@+id/btnThrottle"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/throttle_label"
+            app:icon="@drawable/ic_arrow_up"/>
+
+        <!-- Brake -->
+        <Button
+            android:id="@+id/btnBrake"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:text="@string/brake_label"
+            app:icon="@drawable/ic_arrow_down"/>
+    </LinearLayout>
+
+    <!-- Shift Up/Down -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnShiftUp"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/shift_up_label"
+            app:icon="@drawable/ic_arrow_up"/>
+
+        <Button
+            android:id="@+id/btnShiftDown"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:text="@string/shift_down_label"
+            app:icon="@drawable/ic_arrow_down"/>
+    </LinearLayout>
+
+    <!-- Engine + Parking Brake -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnEngine"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/start_engine_label"
+            app:icon="@drawable/ic_play"/>
+
+        <Button
+            android:id="@+id/btnParkingBrake"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:text="@string/parking_brake_label"
+            app:icon="@drawable/ic_pause"/>
+    </LinearLayout>
+
+    <!-- Exhaust Brake + Retarder -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnExhaustBrake"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/exhaust_brake_label"
+            app:icon="@drawable/ic_key"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginStart="@dimen/spacer_tiny">
+
+            <Button
+                android:id="@+id/btnRetarderDown"
+                style="@style/TruckersGridButton"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/spacer_tiny"
+                android:text="@string/retarder_down_label"
+                app:icon="@drawable/ic_minus"/>
+
+            <Button
+                android:id="@+id/btnRetarderUp"
+                style="@style/TruckersGridButton"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/retarder_up_label"
+                app:icon="@drawable/ic_plus"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Cruise + Dashboard -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnCruise"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/cruise_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnDashboard"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:text="@string/dashboard_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+</LinearLayout>

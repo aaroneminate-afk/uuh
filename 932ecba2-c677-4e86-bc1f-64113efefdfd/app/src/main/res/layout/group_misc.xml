@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/group_misc"
+    android:paddingVertical="@dimen/spacer_tiny"
+    android:paddingHorizontal="@dimen/spacer_small"
+    android:layout_marginTop="@dimen/spacer_tiny">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MISC"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.15"/>
+
+    <!-- F1..F4 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnF1"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/mouse_control_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnF2"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/mirrors_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnF3"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/modes_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnF4"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lights_adjust_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+    <!-- F5..F8 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnF5"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/navigation_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnF6"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/jobs_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnF7"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/diagnostics_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnF8"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/info_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+    <!-- Confirm + Trailer -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnConfirm"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/confirm_label"
+            app:icon="@drawable/ic_check"/>
+
+        <Button
+            android:id="@+id/btnTrailer"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/trailer_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+    <!-- Audio + World map + Garage -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnAudio"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/audio_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnWorldMap"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/world_map_label"
+            app:icon="@drawable/ic_map"/>
+
+        <Button
+            android:id="@+id/btnGarage"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/garage_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+    <!-- Pause + Quick save + Screenshot -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnPause"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/pause_label"
+            app:icon="@drawable/ic_pause"/>
+
+        <Button
+            android:id="@+id/btnQuickSave"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/quick_save_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnScreenshot"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/screenshot_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+    <!-- Backspace + Esc + Enter row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnEsc"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/pause_label"
+            app:icon="@drawable/ic_cancel"/>
+
+        <Button
+            android:id="@+id/btnBackspace"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="Backspace"
+            app:icon="@drawable/ic_backspace"/>
+
+        <Button
+            android:id="@+id/btnEnter"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Enter"
+            app:icon="@drawable/ic_check"/>
+    </LinearLayout>
+
+    <!-- Settings close helper -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_small"
+        android:gravity="end">
+
+        <ImageButton
+            android:id="@+id/btnSettingsClose"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/btn_ghost"
+            android:src="@drawable/ic_cancel"
+            android:contentDescription="Close settings"
+            app:tint="@color/steering_accent"
+            tools:ignore="UseAppTint"/>
+
+    </LinearLayout>
+
+</LinearLayout>

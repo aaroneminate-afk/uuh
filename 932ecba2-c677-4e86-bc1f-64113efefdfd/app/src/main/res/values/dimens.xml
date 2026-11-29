@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacer_tiny">4dp</dimen>
+    <dimen name="spacer_small">8dp</dimen>
+    <dimen name="spacer_medium">12dp</dimen>
+    <dimen name="spacer_large">16dp</dimen>
+    <dimen name="spacer_xlarge">24dp</dimen>
+
+    <dimen name="status_height">40dp</dimen>
+    <dimen name="settings_button_height">36dp</dimen>
+    <dimen name="steering_min_height">140dp</dimen>
+    <dimen name="steering_corner_radius">24dp</dimen>
+    <dimen name="steering_stroke_width">3dp</dimen>
+    <dimen name="grid_button_height">84dp</dimen>
+    <dimen name="grid_corner_radius">16dp</dimen>
+    <dimen name="grid_icon_size">28dp</dimen>
+    <dimen name="group_header_height">32dp</dimen>
+</resources>

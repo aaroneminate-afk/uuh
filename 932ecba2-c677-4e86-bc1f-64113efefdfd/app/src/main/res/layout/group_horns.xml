@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/group_horns"
+    android:paddingVertical="@dimen/spacer_tiny"
+    android:paddingHorizontal="@dimen/spacer_small"
+    android:layout_marginTop="@dimen/spacer_tiny">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HORNS"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.15"/>
+
+    <!-- Horn -->
+    <Button
+        android:id="@+id/btnHorn"
+        style="@style/TruckersGridButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacer_tiny"
+        android:text="@string/horn_label"
+        app:icon="@drawable/ic_horn"/>
+
+    <!-- Air horn -->
+    <Button
+        android:id="@+id/btnAirHorn"
+        style="@style/TruckersGridButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacer_tiny"
+        android:text="@string/air_horn_label"
+        app:icon="@drawable/ic_horn"/>
+
+    <!-- Wipers -->
+    <Button
+        android:id="@+id/btnWipers"
+        style="@style/TruckersGridButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacer_tiny"
+        android:text="@string/wipers_label"
+        app:icon="@drawable/ic_key"/>
+
+</LinearLayout>

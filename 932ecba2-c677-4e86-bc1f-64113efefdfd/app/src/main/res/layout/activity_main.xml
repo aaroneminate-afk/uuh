@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:keepScreenOn="true"
+    android:fontFamily="sans-serif-medium">
+
+    <!-- Status bar -->
+    <LinearLayout
+        android:id="@+id/statusBar"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/status_height"
+        android:background="@color/status_bg"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/spacer_small"
+        android:paddingEnd="@dimen/spacer_small"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/statusIcon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginEnd="@dimen/spacer_small"
+            android:src="@drawable/ic_keyboard"
+            android:contentDescription="@string/status_label"
+            tools:ignore="UseAppTint"/>
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/status_not_registered_label"
+            android:textColor="@color/status_text"
+            android:textSize="14sp"
+            android:maxLines="1"
+            tools:text="Not connected"/>
+
+        <Button
+            android:id="@+id/btnMakeDiscoverable"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacer_small"
+            android:text="@string/make_discoverable_label"
+            app:icon="@drawable/ic_bluetooth"
+            app:iconGravity="textStart"/>
+
+        <Button
+            android:id="@+id/btnConnect"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacer_xsmall"
+            android:text="@string/connect_label"
+            app:icon="@drawable/ic_connect"
+            app:iconGravity="textStart"/>
+
+        <ImageButton
+            android:id="@+id/btnSettings"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/spacer_small"
+            android:background="@drawable/btn_ghost"
+            android:src="@drawable/ic_settings"
+            android:contentDescription="@string/settings_label"
+            android:scaleType="centerInside"
+            app:tint="@color/steering_accent"
+            tools:ignore="UseAppTint"/>
+
+    </LinearLayout>
+
+    <!-- Settings panel -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/settingsPanel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacer_small"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/status_bg"
+        app:cardCornerRadius="@dimen/grid_corner_radius"
+        app:cardElevation="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusBar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacer_medium">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_label"
+                android:textColor="@color/steering_accent"
+                android:textSize="12sp"
+                android:textAllCaps="true"
+                android:letterSpacing="0.12"/>
+
+            <RadioGroup
+                android:id="@+id/steeringModeGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacer_small"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/radioTouchDrag"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:button="@null"
+                    android:checked="true"
+                    android:gravity="center"
+                    android:padding="@dimen/spacer_small"
+                    android:text="@string/steering_mode_touch_label"
+                    android:textColor="@color/white"/>
+
+                <RadioButton
+                    android:id="@+id/radioTiltGyro"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:padding="@dimen/spacer_small"
+                    android:text="@string/steering_mode_tilt_label"
+                    android:textColor="@color/white"/>
+
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/steering_sensitivity_label"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginTop="@dimen/spacer_small"/>
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/sensitivitySlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:valueFrom="1"
+                android:valueTo="5"
+                android:stepSize="0.5"
+                android:value="2.5"
+                app:labelBehavior="gone"
+                app:thumbColor="@color/steering_accent"
+                app:trackColorActive="@color/steering_accent"
+                app:trackColorInactive="@color/btn_bg_pressed"/>
+
+            <TextView
+                android:id="@+id/sensitivityValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:textColor="@color/white"
+                android:textSize="11sp"
+                android:text="2.5"/>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Steering area -->
+    <FrameLayout
+        android:id="@+id/steeringPanel"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/btn_steering"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="@string/steering_label"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/settingsPanel"
+        app:layout_constraintVertical_bias="0.35">
+
+        <ImageView
+            android:id="@+id/steeringWheelIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:src="@drawable/ic_truck"
+            android:contentDescription="@string/steering_label"
+            app:tint="@color/white"
+            tools:ignore="UseAppTint"/>
+
+        <TextView
+            android:id="@+id/steerIndicatorLeft"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left|center_vertical"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="24dp"
+            android:text="◀"
+            android:textColor="@color/steering_accent"
+            android:textSize="24sp"
+            android:alpha="0.6"/>
+
+        <TextView
+            android:id="@+id/steerIndicatorRight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right|center_vertical"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="24dp"
+            android:text="▶"
+            android:textColor="@color/steering_accent"
+            android:textSize="24sp"
+            android:alpha="0.6"/>
+
+        <TextView
+            android:id="@+id/steeringLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="72dp"
+            android:text="@string/steering_label"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"/>
+
+    </FrameLayout>
+
+    <!-- Button grid -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/gridScroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/settingsPanel">
+
+        <LinearLayout
+            android:id="@+id/gridRoot"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacer_small"
+            android:background="@color/status_bg"
+            android:layout_gravity="end"
+            android:keepScreenOn="true">
+
+            <!-- Driving group -->
+            <include layout="@layout/group_driving" android:id="@+id/groupDriving"/>
+
+            <!-- Lights group -->
+            <include layout="@layout/group_lights" android:id="@+id/groupLights"/>
+
+            <!-- Horns/wipers -->
+            <include layout="@layout/group_horns" android:id="@+id/groupHorns"/>
+
+            <!-- Camera views -->
+            <include layout="@layout/group_camera" android:id="@+id/groupCamera"/>
+
+            <!-- Misc -->
+            <include layout="@layout/group_misc" android:id="@+id/groupMisc"/>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

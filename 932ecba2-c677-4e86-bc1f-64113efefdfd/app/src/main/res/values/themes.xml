@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TruckersHidKeyboard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/status_bg</item>
+        <item name="android:navigationBarColor">@color/status_bg</item>
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:foregroundColor">@color/white</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

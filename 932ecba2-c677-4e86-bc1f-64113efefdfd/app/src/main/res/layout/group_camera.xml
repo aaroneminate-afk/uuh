@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/group_camera"
+    android:paddingVertical="@dimen/spacer_tiny"
+    android:paddingHorizontal="@dimen/spacer_small"
+    android:layout_marginTop="@dimen/spacer_tiny">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CAMERA"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.15"/>
+
+    <!-- 1..9 in one row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnCam1"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/camera_1_label"
+            app:icon="@drawable/ic_camera"/>
+
+        <Button
+            android:id="@+id/btnCam2"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/camera_2_label"
+            app:icon="@drawable/ic_camera"/>
+
+        <Button
+            android:id="@+id/btnCam3"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:text="@string/camera_3_label"
+            app:icon="@drawable/ic_camera"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnCam4"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/camera_4_label"
+            app:icon="@drawable/ic_camera"/>
+
+        <Button
+            android:id="@+id/btnCam5"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/camera_5_label"
+            app:icon="@drawable/ic_camera"/>
+
+        <Button
+            android:id="@+id/btnCam6"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:text="@string/camera_6_label"
+            app:icon="@drawable/ic_camera"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnCam7"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/camera_7_label"
+            app:icon="@drawable/ic_camera"/>
+
+        <Button
+            android:id="@+id/btnCam8"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/camera_8_label"
+            app:icon="@drawable/ic_camera"/>
+
+        <Button
+            android:id="@+id/btnCam9"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/grid_button_height"
+            android:layout_weight="1"
+            android:text="@string/camera_9_label"
+            app:icon="@drawable/ic_camera"/>
+    </LinearLayout>
+
+    <!-- Rotate camera -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnRotateCcw"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/rotate_ccw_label"
+            app:icon="@drawable/ic_arrow_left"/>
+
+        <Button
+            android:id="@+id/btnRotateCw"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/rotate_cw_label"
+            app:icon="@drawable/ic_arrow_right"/>
+    </LinearLayout>
+
+    <!-- Numpad helpers -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnNumpad0"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/numpad_0_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnNumpad1"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/numpad_1_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnNumpad3"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/numpad_3_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnNumpad5"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/numpad_5_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnNumpad7"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/numpad_7_label"
+            app:icon="@drawable/ic_key"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/btnNumpad8"
+                style="@style/TruckersGridButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/spacer_tiny"
+                android:text="@string/numpad_8_label"
+                app:icon="@drawable/ic_key"/>
+
+            <Button
+                android:id="@+id/btnNumpad9"
+                style="@style/TruckersGridButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/numpad_9_label"
+                app:icon="@drawable/ic_key"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacer_tiny">
+
+        <Button
+            android:id="@+id/btnNumpadDiv"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/numpad_div_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnNumpadMult"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacer_tiny"
+            android:text="@string/numpad_mult_label"
+            app:icon="@drawable/ic_key"/>
+
+        <Button
+            android:id="@+id/btnNumpadAdd"
+            style="@style/TruckersGridButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/numpad_add_label"
+            app:icon="@drawable/ic_key"/>
+    </LinearLayout>
+
+</LinearLayout>
